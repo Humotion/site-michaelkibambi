@@ -1,0 +1,10 @@
+{
+  // Réglages de mise en ligne du site sur Cloudflare.
+  // Le nom doit rester identique au nom de l'application dans Cloudflare.
+  "name": "site-michaelkibambi",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}
