@@ -9,14 +9,15 @@
 <link rel="preload" href="/assets/fonts/courier-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#161514" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6d0dc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#cda8b4" media="(prefers-color-scheme: dark)">
 </head>
-<body>
+<body class="teinte-rose">
 <a class="lien-passer" href="#contenu">Aller au contenu</a>
-<div class="page">
+<div class="bandeau rose">
+<div class="cadre">
 <header class="entete">
-<a class="signature" href="/">Michael Kibambi</a>
+<a class="signature" href="/">Michael KIBAMBI</a>
 <nav aria-label="Navigation principale">
 <ul>
 <li><a href="/#applications">Applications</a></li>
@@ -24,7 +25,6 @@
 </ul>
 </nav>
 </header>
-<main id="contenu">
 <nav class="fil" aria-label="Fil d'Ariane">
 <ol>
 <li><a href="/#applications">Applications</a></li>
@@ -32,8 +32,10 @@
 <li aria-current="page">Assistance</li>
 </ol>
 </nav>
-
+<div class="titre-page">
+<span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="18" height="10" rx="1"/><path d="M3 13.5h18"/><g transform="rotate(-14 3 10)"><rect x="3" y="5.5" width="18" height="4.5" rx="0.5"/><path d="M8.5 5.5 6.5 10M13.5 5.5l-2 4.5M18.5 5.5l-2 4.5"/></g></svg></span>
 <h1>Assistance Clap</h1>
+</div>
 <nav class="onglets" aria-label="Pages de Clap">
 <ul>
 <li><a href="/clap/">Présentation</a></li>
@@ -41,7 +43,9 @@
 <li><a href="/clap/assistance/" aria-current="page">Assistance</a></li>
 </ul>
 </nav>
-
+</div>
+</div>
+<main id="contenu" class="cadre contenu">
 <p class="chapeau">Les réponses aux questions les plus fréquentes, et comment me joindre si la vôtre n'y est pas.</p>
 
 <h2>Questions fréquentes</h2>
@@ -68,12 +72,13 @@
 </section>
 </main>
 <footer class="pied">
+<div class="cadre">
 <ul>
 <li><a href="/mentions-legales/">Mentions légales</a></li>
 <li><a href="https://michaelkibambi.fr">michaelkibambi.fr</a></li>
 </ul>
-<p>© 2026 Michael Kibambi</p>
-</footer>
+<p>© 2026 Michael KIBAMBI</p>
 </div>
+</footer>
 </body>
 </html>

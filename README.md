@@ -1,6 +1,6 @@
 # Site michaelkibambi.com
 
-Site des applications de Michael Kibambi : accueil, pages de CaisseJuste et du clap (présentation, confidentialité, assistance), mentions légales.
+Site des applications de Michael KIBAMBI : accueil, pages de CaisseJuste et du clap (présentation, confidentialité, assistance), mentions légales.
 
 Tout le site est dans le dossier `site/`. Pas de framework, pas de build : de simples pages HTML.
 
@@ -10,14 +10,14 @@ Tout le site est dans le dossier `site/`. Pas de framework, pas de build : de si
 
 ## Mise en ligne
 
-1. **GitHub.** Créer un nouveau dépôt public, par exemple `Humotion/michaelkibambi-com`. Choisir « uploading an existing file », glisser le dossier `site` et ce fichier `README.md`, puis valider (Commit).
-2. **Cloudflare.** Calcul › Workers & Pages › Créer › onglet Pages › Importer un dépôt Git. Autoriser GitHub, choisir le dépôt, puis :
-   - Préréglage du framework : Aucun
+1. **GitHub.** Dépôt public `Humotion/site-michaelkibambi`. Choisir « uploading an existing file », glisser le dossier `site`, ce fichier `README.md` et le fichier `wrangler.jsonc`, puis valider (Commit).
+2. **Cloudflare.** Calcul › Workers et Pages › Créer une application › Depuis le dépôt Git › Connecter GitHub. Autoriser GitHub, choisir le dépôt `site-michaelkibambi`, puis :
+   - Nom de l'application : `site-michaelkibambi` (identique au nom inscrit dans `wrangler.jsonc`)
    - Commande de build : laisser vide
-   - Répertoire de sortie : `site`
+   - Commande de déploiement : `npx wrangler deploy` (valeur proposée par défaut)
 
-   Enregistrer et déployer.
-3. **Domaine.** Dans le projet Pages, onglet Domaines personnalisés : ajouter `michaelkibambi.com`, puis `www.michaelkibambi.com`.
+   Déployer. Le fichier `wrangler.jsonc` indique à Cloudflare de publier le dossier `site` et d'afficher `404.html` pour les adresses inconnues.
+3. **Domaine.** Dans l'application, Paramètres › Domaines et itinéraires › Ajouter › Domaine personnalisé : ajouter `michaelkibambi.com`, puis `www.michaelkibambi.com`.
 
 Si un écran de Cloudflare ne ressemble pas à ces étapes, une capture suffit pour retrouver le bon chemin.
 

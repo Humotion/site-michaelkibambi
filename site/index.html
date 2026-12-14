@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Michael Kibambi – Applications</title>
-<meta name="description" content="Les applications de Michael Kibambi, comédien et réalisateur : Gestimo, CaisseJuste et une appli de clap de tournage.">
+<title>Michael KIBAMBI – Applications</title>
+<meta name="description" content="Les applications de Michael KIBAMBI, comédien et réalisateur : Gestimo, CaisseJuste et une appli de clap de tournage.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/courier-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#161514" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#22377a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111a3a" media="(prefers-color-scheme: dark)">
 </head>
-<body>
+<body class="accueil teinte-nuit">
 <a class="lien-passer" href="#contenu">Aller au contenu</a>
-<div class="page">
+<div class="bandeau nuit">
+<div class="cadre">
 <header class="entete">
-<a class="signature" href="/">Michael Kibambi</a>
+<a class="signature" href="/">Michael KIBAMBI</a>
 <nav aria-label="Navigation principale">
 <ul>
 <li><a href="/#applications">Applications</a></li>
@@ -24,33 +25,44 @@
 </ul>
 </nav>
 </header>
-<main id="contenu">
-<section class="scene" aria-label="Présentation">
+<h1 class="invisible">Les applications de Michael KIBAMBI</h1>
+<div class="pile">
+<span class="page-couleur page-or" aria-hidden="true"></span>
+<span class="page-couleur page-rose" aria-hidden="true"></span>
+<span class="page-couleur page-vert" aria-hidden="true"></span>
+<section class="feuille" aria-label="Présentation">
 <p class="slug">INT. ATELIER — JOUR</p>
 <p class="action">Une table de montage. Un iPhone posé à côté d'un clap.</p>
 <p class="personnage">MICHAEL</p>
 <p class="dialogue"><mark>Je suis comédien et réalisateur. Je fais aussi des applications : un jeu, une caisse, un clap.</mark></p>
 </section>
-
+</div>
+</div>
+</div>
+<main id="contenu" class="cadre contenu">
 <section class="applications" id="applications" aria-labelledby="titre-applis">
 <h2 id="titre-applis">Applications</h2>
+<p class="intro-applis">Chaque appli a sa couleur, comme les pages de révision d'un scénario.</p>
 
-<article class="appli">
+<div class="grille">
+<article class="appli teinte-or">
 <div class="appli-tete">
-<h3><a href="https://gestimoapp.com">Gestimo</a></h3>
-<p class="statut">Disponible sur l'App Store</p>
+<span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 4.5c4.6 1.3 10.4 1.3 15 0v6.5a7.5 7.5 0 0 1-15 0z"/><path d="M8 10.2c.6-.7 1.7-.7 2.3 0M13.7 10.2c.6-.7 1.7-.7 2.3 0"/><path d="M9 14c1.7 1.6 4.3 1.6 6 0"/></svg></span>
+<p class="tampon dispo">Disponible</p>
 </div>
-<p>Un jeu de devinettes à jouer en équipes, en famille ou entre amis, dans l'univers d'un théâtre ambulant.</p>
+<h3><a href="https://gestimoapp.com">Gestimo</a></h3>
+<p>Un jeu de devinettes à jouer en équipes, en famille ou entre amis, dans l'univers d'un théâtre ambulant. Disponible sur l'App Store.</p>
 <ul class="liens">
 <li><a href="https://gestimoapp.com">Site de Gestimo</a></li>
 </ul>
 </article>
 
-<article class="appli">
+<article class="appli teinte-vert">
 <div class="appli-tete">
-<h3><a href="/caissejuste/">CaisseJuste</a></h3>
-<p class="statut">Sortie prévue en 2027</p>
+<span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="6.5" ry="2.5"/><path d="M5.5 6v4c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5V6"/><path d="M5.5 10v4c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5v-4"/><path d="M5.5 14v4c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5v-4"/></svg></span>
+<p class="tampon bientot">Sortie 2027</p>
 </div>
+<h3><a href="/caissejuste/">CaisseJuste</a></h3>
 <p>Pour compter sa caisse billet par billet et pièce par pièce, puis la clôturer sans refaire le calcul à la main.</p>
 <ul class="liens">
 <li><a href="/caissejuste/">Présentation</a></li>
@@ -59,11 +71,12 @@
 </ul>
 </article>
 
-<article class="appli">
+<article class="appli teinte-rose">
 <div class="appli-tete">
-<h3><a href="/clap/">Clap</a></h3>
-<p class="statut">Sortie prévue en 2027</p>
+<span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="18" height="10" rx="1"/><path d="M3 13.5h18"/><g transform="rotate(-14 3 10)"><rect x="3" y="5.5" width="18" height="4.5" rx="0.5"/><path d="M8.5 5.5 6.5 10M13.5 5.5l-2 4.5M18.5 5.5l-2 4.5"/></g></svg></span>
+<p class="tampon bientot">Sortie 2027</p>
 </div>
+<h3><a href="/clap/">Clap</a></h3>
 <p>Un clap de tournage en français, anglais, espagnol et italien, pensé pour le montage sous Final Cut Pro.</p>
 <ul class="liens">
 <li><a href="/clap/">Présentation</a></li>
@@ -71,17 +84,19 @@
 <li><a href="/clap/assistance/">Assistance</a></li>
 </ul>
 </article>
+</div>
 </section>
 
 <p class="note note-fin">Une question sur une application ? Écrivez-moi à <a href="mailto:apps@michaelkibambi.com">apps@michaelkibambi.com</a>.</p>
 </main>
 <footer class="pied">
+<div class="cadre">
 <ul>
 <li><a href="/mentions-legales/">Mentions légales</a></li>
 <li><a href="https://michaelkibambi.fr">michaelkibambi.fr</a></li>
 </ul>
-<p>© 2026 Michael Kibambi</p>
-</footer>
+<p>© 2026 Michael KIBAMBI</p>
 </div>
+</footer>
 </body>
 </html>
