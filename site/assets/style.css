@@ -305,3 +305,15 @@ dl.infos dd { margin: 0; color: #d6d6d2; }
 .contenu .tampon { margin: 0; }
 .contenu .applications > h2 { font-size: clamp(1.75rem, 4vw, 2.25rem); margin: 0 0 0.25rem; }
 .icone { flex: none; }
+
+/* Le générique : liens vers les autres activités */
+.generique { margin: 5rem 0 0; text-align: center; }
+.contenu .generique h2 { font-size: 1rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gris); margin: 0 0 1.75rem; }
+.generique dl { margin: 0; font-family: var(--script); }
+.generique dl > div { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 0.9rem; }
+.generique dt { text-align: right; color: var(--gris); }
+.generique dd { margin: 0; text-align: left; font-weight: 700; }
+@media (max-width: 32rem) {
+  .generique dl > div { grid-template-columns: 1fr; gap: 0; margin-bottom: 1.25rem; }
+  .generique dt, .generique dd { text-align: center; }
+}
